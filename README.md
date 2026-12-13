@@ -2,6 +2,11 @@
 
 Aplicación web hecha con React y Vite que muestra indicadores y el listado de proyectos, cargados de forma asíncrona desde un archivo JSON.
 
+## Enlaces
+
+- Repositorio: https://github.com/Stevan-alt/habilitacion-desarrollo
+- Despliegue: https://habilitacion-desarrollo.vercel.app
+
 ## Tecnologías
 
 - React 18
