@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Rediseño del sitio institucional",
+    "descripcion": "Nueva estructura de contenidos y diseño adaptable para el sitio web.",
+    "estado": "en progreso",
+    "responsable": "Laura Gómez",
+    "fechaLimite": "2027-01-15",
+    "avance": 60
+  },
+  {
+    "id": 2,
+    "nombre": "Aplicación móvil de inscripciones",
+    "descripcion": "App para registrar y consultar inscripciones desde el celular.",
+    "estado": "en progreso",
+    "responsable": "Carlos Pérez",
+    "fechaLimite": "2027-02-10",
+    "avance": 35
+  },
+  {
+    "id": 3,
+    "nombre": "Migración de base de datos",
+    "descripcion": "Traslado de la información histórica al nuevo servidor.",
+    "estado": "finalizado",
+    "responsable": "Andrea Rojas",
+    "fechaLimite": "2026-11-30",
+    "avance": 100
+  },
+  {
+    "id": 4,
+    "nombre": "Manual de usuario del sistema",
+    "descripcion": "Documentación paso a paso para los usuarios finales.",
+    "estado": "pendiente",
+    "responsable": "Laura Gómez",
+    "fechaLimite": "2027-03-01",
+    "avance": 0
+  },
+  {
+    "id": 5,
+    "nombre": "Módulo de reportes",
+    "descripcion": "Generación de reportes en PDF y Excel a partir de los datos del sistema.",
+    "estado": "pendiente",
+    "responsable": "Carlos Pérez",
+    "fechaLimite": "2027-03-20",
+    "avance": 0
+  },
+  {
+    "id": 6,
+    "nombre": "Pruebas de rendimiento",
+    "descripcion": "Medición de tiempos de respuesta bajo carga.",
+    "estado": "finalizado",
+    "responsable": "Andrea Rojas",
+    "fechaLimite": "2026-12-05",
+    "avance": 100
+  }
+]
